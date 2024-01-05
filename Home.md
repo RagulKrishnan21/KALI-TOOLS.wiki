@@ -178,16 +178,66 @@ To display the total interfaces available in the system, type the following comm
 
 To Choose a following interface and capture traffic and save the traffic, type the following command:tcpdump -i eth0 -w sample.pcap
 
+To Display the Captured Packets, type the following command: sudo tcpdump -r sample.pcap
+
 ![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/2923390b-e4ad-4a80-a421-50cd15f5d3a3)
 
 
-To Display the Captured Packets, type the following command: sudo tcpdump -r sample.pcap
+***
+
+
+**Wireshark**
+
+Wireshark is a graphical network protocol analyzer that captures and inspects packets on a network in real-time. It provides a user-friendly interface to analyze and display detailed information about the data exchanged between devices. Wireshark supports various protocols, allowing users to troubleshoot network issues, identify security threats, and gain insights into network communication
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/6d9c9f6e-0e6b-47f4-8422-1dc43d6aeeed)
+
+We can any Interface from the list and capture the live network traffic.
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/da0b488d-20f1-4bb2-8315-8c4dbabbaab0)
+
+***
 
 
 
 
 
 
+
+***
+
+
+**Wireless Attacks**
+
+**Wifite**
+
+Wifite is a Python script used for automated wireless auditing and cracking of WEP, WPA, and WPS encrypted networks. It streamlines the process of scanning and attacking wireless networks by automating tasks like capturing handshakes and performing dictionary or brute-force attacks on password security.
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/f6d72d32-5a5f-4e88-9e5b-923bf4c80f8b)
+
+The Above command will list all the wireless devices we need to choose the device and it performs deauth attack on the clients then captures the handshake and try to crack the password by brute force method.
+
+**Aircrack-ng**
+
+Aircrack-ng is a powerful suite of tools for assessing and cracking Wi-Fi security. It includes utilities for capturing wireless packets, analyzing WEP and WPA/WPA2 handshakes, and performing dictionary or brute-force attacks to recover Wi-Fi passwords. Aircrack-ng is widely used by security professionals and ethical hackers to test the vulnerability of wireless networks, helping improve their security.
+
+First step is to change the wireless adapter to monitor mode, type the following command: airmon-ng start wlan0 
+
+To list all the available networks, type the following command: airodump-ng
+
+We can see Various wifi with BSSID Channel Number, etc. We can select any BSSID and we can monitor it by typing the command: airodump-ng -c 10 --bssid of the network -w interface name
+
+It is showing the information about the station that is connected to us can send the deauthentication codes and capture the handshake. For sending the deauthentication following the command: aireplay-ng -0 2 -a _STATION BSSID_ -c _NETWORK BSSID_ wireless interface. It waits and capture the packet and using the .pcap file we can crack the password.
+
+**Reaver**
+
+Reaver is a command-line tool designed for brute-force attacks on Wi-Fi Protected Setup (WPS) enabled routers. It exploits vulnerabilities in the WPS protocol to recover the router's WPA/WPA2 passphrase. Reaver automates the process by attempting numerous PIN combinations, making it effective against routers with weak or default WPS PINs.
+
+To list all the available networks, type the following command: sudo airodump-ng wlan0mon
+
+From the list of Available devices, Choose and Device with BSSID and we give the input to the reaver and tries to brute force the password.
+
+sudo reaver -i wlan0mon -b 7C:45:D0:0B:60:E8 -v this command will bruteforce password.
 
 
 
