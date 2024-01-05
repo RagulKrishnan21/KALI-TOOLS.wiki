@@ -114,10 +114,43 @@ RecordMyDesktop is a screen recording application for Linux that allows users to
 
 
 ***
+**Forensics**
 
+**Scalpel**
 
+Scalpel is an open-source file carving and data recovery tool used to extract specific file types from corrupted or damaged storage media. Operating at a low level, Scalpel searches for file signatures and headers to reconstruct files, making it effective in retrieving data from fragmented or partially overwritten storage. It is commonly employed in digital forensics and data recovery scenarios where the file system is compromised or inaccessible.
 
+scalpel -h
 
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/5a5c3fdd-5ae9-44ca-b84b-040bc8cb8d5f)
+
+**Binwalk**
+
+Binwalk is a command-line tool designed for analyzing and extracting information from binary files, including firmware images and other embedded systems data. It identifies file signatures, compression, and encryption within binaries, aiding in reverse engineering and vulnerability analysis. Binwalk is widely used in cybersecurity for examining firmware, identifying hidden files, and uncovering potential security issues in embedded systems and IoT devices.
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/8ef10998-fff8-4115-8a0b-9da0d5262c43)
+
+**Bulk Extractor**
+
+Bulk Extractor is a digital forensics tool designed for extracting valuable information from large datasets. It automatically scans files and unstructured data to identify and catalog artifacts such as email addresses, credit card numbers, and other potential evidence. Bulk Extractor is commonly used in cybersecurity and law enforcement investigations to streamline the process of locating critical information within digital evidence.
+
+bulk_extractor -h
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/c68e7f86-419b-4fcf-bff7-80b06d4efab0)
+
+***
+
+**Sniffing and Spoofing**
+
+**macchanger**
+
+Macchanger is a command-line tool for changing the MAC (Media Access Control) address of a network interface on a Linux system. It helps enhance privacy and security by allowing users to disguise their device's identity on a network. Macchanger can randomly generate or set a specific MAC address, providing a simple way to avoid tracking and mitigate certain network security risks.
+
+To View the current MAC Address of eth0 type the following command: macchanger -s eth0
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/c795e540-7b88-4bfa-beca-bd7bfc56b900)
+
+To Change the MAC Address of the interface eth0 we need to turn down the eth0 interface, type the following command to perform the mentioned operation: sudo ifconfig eth0 down
 
 
 
