@@ -140,6 +140,9 @@ bulk_extractor -h
 
 ***
 
+***
+
+
 **Sniffing and Spoofing**
 
 **macchanger**
@@ -152,8 +155,33 @@ To View the current MAC Address of eth0 type the following command: macchanger -
 
 To Change the MAC Address of the interface eth0 we need to turn down the eth0 interface, type the following command to perform the mentioned operation: sudo ifconfig eth0 down
 
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/2f74176e-1d9a-4845-9156-c483b9e56bbe)
+
+To change the Random MAC Address type the following command: macchanger -r eth0
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/396a84cf-5076-4d33-9fab-99c665a7a50f)
+
+To change into specific MAC Address type the following command: sudo macchanger -m 08:00:27:50:85:c8 eth0
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/9951bae9-20a8-4442-be50-db7aea3705d1)
 
 
+***
+
+**tcpdump**
+
+Tcpdump is a command-line packet analyzer for Unix-like operating systems. It captures and displays network traffic in real-time or saves it to a file for later analysis. Tcpdump allows users to inspect and filter network packets based on various criteria such as protocols, IP addresses, and ports.
+
+To display the total interfaces available in the system, type the following command: tcpdump -D
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/507ed4ab-3fcb-4c34-b319-0d181824fdfc)
+
+To Choose a following interface and capture traffic and save the traffic, type the following command:tcpdump -i eth0 -w sample.pcap
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/2923390b-e4ad-4a80-a421-50cd15f5d3a3)
+
+
+To Display the Captured Packets, type the following command: sudo tcpdump -r sample.pcap
 
 
 
