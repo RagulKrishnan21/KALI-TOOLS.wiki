@@ -53,6 +53,73 @@ Nmap script scan can be done by adding -sC flag to the nmap command.
 
 ![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/60e8a8e5-2d2c-4d9c-9901-e790a357dccf)
 
+**Social Engineering Tools**
+
+The Social Engineering Toolkit (SET) is an open-source framework designed for ethical hacking and penetration testing. It automates various social engineering attacks, including phishing, credential harvesting, and malicious website creation. SET provides a user-friendly interface to perform targeted attacks, helping security professionals assess the susceptibility of individuals or organizations to social engineering tactics. Its features include payload creation, email and SMS spoofing, making it a comprehensive tool for testing and improving security awareness.
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/e9a5aeca-cb80-45c2-a327-e546020a5a73)
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/24019c9c-8849-45e7-b963-537bac7fd472)
+
+**Maltego**
+
+Maltego is a powerful open-source intelligence (OSINT) and data visualization tool used for link analysis and information gathering. It enables users to visualize complex relationships between entities on the internet, such as people, organizations, and websites. Maltego aggregates data from various sources, including public databases and social networks, providing a comprehensive view of interconnected information.
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/5797a57f-3f10-4ed4-9699-a10abe0584e8)
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/4b97434d-726f-4c3d-a449-2c38613125b6)
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/527ec887-bd0e-47a8-b0a4-b3cb8a49e0c3)
+
+***
+
+
+**Reporting Tools**
+
+**Pipal**
+
+Pipal serves as a tool for studying and analyzing password data, offering insights into password security by examining lists and patterns. Its functionality aids in recognizing common or weak passwords, contributing to the assessment of overall password strength and potential vulnerabilities..
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/bc18f0eb-3853-487e-a8a8-547d514033e8)
+
+Creating a wordlist password.txt and performing its evaluation using pipal tool.
+
+pipal password.txt
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/a8f6008b-a95a-4361-96d8-b0f2397f3611)
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/7b14a683-6160-41e0-9174-f44f449bc158)
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/aa31e13c-b3fb-483f-a4ef-aa4c7a7c4d48)
+
+**Cutycapt**
+
+Cutycapt is a command-line utility that allows users to capture screenshots of web pages. It utilizes the WebKit rendering engine to convert HTML or web pages into various image formats. Cutycapt is commonly used in scripting and automated processes for generating website thumbnails, monitoring web content, or creating visual archives.
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/fa840141-f881-470c-bd23-988c64feed6a)
+
+cutycapt --url=www.google.com --out=google.png
+
+display google.png
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/34a83348-3ed8-4fc7-8803-7cecb2c8e3c0)
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/aac787d8-14b1-45fb-8a53-9c36c53aedbe)
+
+**RecordMyDesktop**
+
+RecordMyDesktop is a screen recording application for Linux that allows users to capture desktop activities and create video recordings. It offers options for recording the entire screen or a specific area, along with audio capture. RecordMyDesktop produces output in the Ogg Theora format and is popular for creating tutorials, demonstrations, or sharing desktop sessions on Linux platforms.
+
+![image](https://github.com/RagulKrishnan21/KALI-TOOLS/assets/140303514/8c133422-8ec9-40fd-8dba-1198811c24d4)
+
+
+***
+
+
+
+
+
+
 
 
 
